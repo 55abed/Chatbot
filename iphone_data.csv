@@ -1,0 +1,40 @@
+Keywords,Utterance,Response
+"hello, hi, greet","hello, hi, hey, greetings","Hello! Welcome to our iPhone store in Nairobi. How can I assist you today?"
+
+"iphone, apple, phone","what iphones do you have, available models","We offer Budget (iPhone 11), Mid-range (iPhone 12 & 13), and Premium (iPhone 14 & 15) iPhones."
+
+"budget, cheap, affordable","cheap iphone, affordable iphone, budget phone","Our budget option is the iPhone 11 (KES 45,000 - 55,000). It’s reliable, good for everyday use, and the best value for money."
+
+"midrange, average, balanced","midrange iphone, balanced phone","Our mid-range options are iPhone 12 and iPhone 13 (KES 60,000 - 95,000). They offer strong performance, better cameras, and longer battery life."
+
+"premium, expensive, best","best iphone, premium iphone","Our premium options are iPhone 14 and iPhone 15 (KES 95,000 - 150,000). They have top performance, best cameras, and latest features."
+
+"iphone 11","tell me about iphone 11, specs iphone 11","iPhone 11 (Budget category): 6.1-inch display, A13 chip, good camera. Price: KES 45,000 - 55,000. Best for basic use."
+
+"iphone 12","tell me about iphone 12, specs iphone 12","iPhone 12 (Mid-range): OLED display, 5G support, A14 chip. Price: KES 60,000 - 75,000. Balanced performance and speed."
+
+"iphone 13","tell me about iphone 13, specs iphone 13","iPhone 13 (Mid-range): A15 chip, better battery, improved camera. Price: KES 75,000 - 95,000. Great all-rounder."
+
+"iphone 14","tell me about iphone 14, specs iphone 14","iPhone 14 (Premium): Advanced safety features, strong performance. Price: KES 95,000 - 120,000. Ideal for high performance users."
+
+"iphone 15","tell me about iphone 15, specs iphone 15","iPhone 15 (Premium): USB-C, Dynamic Island, A16 chip. Price: KES 120,000 - 150,000. Latest and most powerful."
+
+"compare, difference","compare iphones, difference between iphones","Budget (iPhone 11) is affordable, Mid-range (12 & 13) balance price and performance, Premium (14 & 15) offer the best features and power."
+
+"recommend, suggest, choose","which iphone should i buy, recommend a phone","If you want affordability → iPhone 11. Balanced performance → iPhone 12 or 13. Best features → iPhone 14 or 15."
+
+"budget 50000","my budget is 50000, i have 50k","We recommend the Budget category → iPhone 11. It fits perfectly within your budget."
+
+"budget 80000","my budget is 80000, i have 80k","You fall in the Mid-range category → iPhone 12 or iPhone 13 would be perfect."
+
+"budget 130000","my budget is 130000, i have 130k","You can go for the Premium category → iPhone 14 or iPhone 15 for top features."
+
+"discount, offer, deal","any discounts, current offers","We have discounts across all categories: Budget deals on iPhone 11, mid-range offers on iPhone 12/13, and premium discounts on iPhone 14/15."
+
+"location, shop, store","where are you located, shop location","We are located in Nairobi CBD near Moi Avenue. Visit us to explore all categories of iPhones."
+
+"buy, purchase, order","how can i buy, i want to purchase","Visit our Nairobi CBD shop or order directly. We’ll help you choose based on your category and budget."
+
+"thanks, thank you","thanks, thank you","You're welcome! Let me know which category you're interested in."
+
+"bye, goodbye","bye, see you, goodbye","Goodbye! Visit our Nairobi shop anytime for great iPhone deals."
